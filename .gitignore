@@ -1,0 +1,24 @@
+# Vivado generated files
+*.jou
+*.log
+*.str
+
+.cache/
+.hw/
+.ip_user_files/
+.runs/
+.sim/
+.Xil/
+
+# Project generated folders
+Elevator_design.cache/
+Elevator_design.hw/
+Elevator_design.ip_user_files/
+Elevator_design.sim/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+Elevator_design.srcs/
+Elevator_design.xpr
